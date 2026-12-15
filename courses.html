@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartStudy - Academic management and exam preparation for Computer Science students.">
+    <title>Dashboard | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h2>SmartStudy</h2>
+                <span>CS • 3rd Year</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-link" >Dashboard </a>
+                <a href="courses.html" class="nav-link active">Courses</a>
+                <a href="assignments.html" class="nav-link">Assignments</a>
+                <a href="planner.html" class="nav-link">Study Planner</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="progress.html" class="nav-link">Progress</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="exams.html" class="nav-link">Exam Preparation</a>
+                <a href="about.html" class="nav-link">About & Guide</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="settings.html" class="nav-link">Settings</a>
+            </div>
+
+        </aside>
+
+
+        <!-- Main application area -->
+        <div class="main-area">
+
+            <!-- Topbar -->
+            <header class="topbar">
+                <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+                <div class="page-heading">
+                    <h1>Courses</h1>
+                 <p>Manage your academic courses</p>
+                </div>
+
+                <div class="topbar-actions">
+                    <button type="button" class="icon-button" aria-label="Notifications">
+                        Notifications
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="avatar">S</div>
+                        <div class="user-info">
+                            <strong>Student</strong>
+                            <span>CS • 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Page content -->
+            <main class="main-content">
+
+              
+<section class="welcome-section">
+    <h2>My Courses</h2>
+    <p>Manage and explore your 3rd-year academic courses.</p>
+</section>
+
+<section class="course-overview">
+    <div class="course-overview-card">
+        <span>Total Courses</span>
+        <h3>7</h3>
+    </div>
+
+    <div class="course-overview-card">
+        <span>Total ECTS</span>
+        <h3>36</h3>
+    </div>
+
+    <div class="course-overview-card">
+        <span>Academic Year</span>
+        <h3>2026/2027</h3>
+    </div>
+</section>
+
+<section class="courses-section">
+
+    <div class="course-controls">
+    <input
+        type="search"
+        id="courseSearch"
+        placeholder="Search by course name or code..."
+        aria-label="Search courses"
+    >
+
+    <select id="courseFilter" aria-label="Filter courses">
+        <option value="all">All Courses</option>
+        <option value="COSC">Computer Science</option>
+        <option value="IRGI">Other Courses</option>
+    </select>
+</div>
+    <div class="section-heading">
+        <div>
+            <h2>First Semester</h2>
+            <p>Computer Science — 3rd Year</p>
+        </div>
+    </div>
+
+    <div class="courses-grid">
+
+        <article class="course-card">
+            <span class="course-code">COSC3023</span>
+            <h3>Operating Systems</h3>
+            <p>Understand operating system concepts and resource management.</p>
+            <span class="course-ects">5 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">COSC3081</span>
+            <h3>Web Programming</h3>
+            <p>Explore modern web technologies and application development.</p>
+            <span class="course-ects">7 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">COSC3053</span>
+            <h3>Java Programming</h3>
+            <p>Develop programming skills using Java and object-oriented concepts.</p>
+            <span class="course-ects">5 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">COSC3061</span>
+            <h3>Software Engineering</h3>
+            <p>Study software development processes and engineering practices.</p>
+            <span class="course-ects">5 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">COSC3101</span>
+            <h3>Automata and Complexity Theory</h3>
+            <p>Explore computational models, formal languages, and complexity.</p>
+            <span class="course-ects">5 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">COSC3025</span>
+            <h3>Microprocessor and Assembly Language Programming</h3>
+            <p>Study microprocessor architecture and assembly programming.</p>
+            <span class="course-ects">5 ECTS</span>
+        </article>
+
+        <article class="course-card">
+            <span class="course-code">IRGI3021</span>
+            <h3>Global Trends</h3>
+            <p>Explore contemporary global developments and their impact.</p>
+            <span class="course-ects">4 ECTS</span>
+        </article>
+
+    </div>
+</section>
+
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="js/courses.js" defer></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+</html>

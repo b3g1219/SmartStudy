@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartStudy - Academic management and exam preparation for Computer Science students.">
+    <title>Dashboard | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h2>SmartStudy</h2>
+                <span>CS • 3rd Year</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="courses.html" class="nav-link ">Courses</a>
+                <a href="assignments.html" class="nav-link">Assignments</a>
+                <a href="planner.html" class="nav-link">Study Planner</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="progress.html" class="nav-link">Progress</a>
+                <a href="resources.html" class="nav-link active">Resources</a>
+                <a href="exams.html" class="nav-link">Exam Preparation</a>
+                <a href="about.html" class="nav-link">About & Guide</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="settings.html" class="nav-link">Settings</a>
+            </div>
+
+        </aside>
+
+
+        <!-- Main application area -->
+        <div class="main-area">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+                <div class="page-heading">
+                <h1>Resources</h1>
+                 <p>Access and manage your study materials</p>
+               </div>
+
+                <div class="topbar-actions">
+                    <button type="button" class="icon-button" aria-label="Notifications">
+                        Notifications
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="avatar">S</div>
+                        <div class="user-info">
+                            <strong>Student</strong>
+                            <span>CS • 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Page content -->
+            <main class="main-content">
+
+<section class="welcome-section">
+    <h2>Learning Resources</h2>
+    <p>Explore shared course materials and manage your personal resources.</p>
+</section>
+
+<!-- Shared course resources -->
+<section class="resources-section">
+    <div class="section-heading">
+        <h2>Shared Course Resources</h2>
+        <p>Learning materials available to all students.</p>
+    </div>
+
+    <div id="sharedCourseList" class="resource-courses-grid">
+        <!-- JavaScript will generate the seven course cards -->
+    </div>
+</section>
+
+<!-- Personal resources -->
+<section class="resources-section">
+    <div class="section-heading">
+        <h2>My Personal Resources</h2>
+        <p>Upload and manage your own learning materials.</p>
+    </div>
+
+    <form id="personalResourceForm" class="resource-upload-form">
+        <div class="form-group">
+            <label for="personalResourceCourse">Select course</label>
+            <select id="personalResourceCourse" required>
+                <option value="">Choose a course</option>
+                <option value="COSC3023">Operating Systems</option>
+                <option value="COSC3081">Web Programming</option>
+                <option value="COSC3053">Java Programming</option>
+                <option value="COSC3061">Software Engineering</option>
+                <option value="COSC3101">Automata and Complexity Theory</option>
+                <option value="COSC3025">Microprocessor and Assembly Language</option>
+                <option value="IRGI3021">Global Trends</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="personalResourceFile">Choose file</label>
+            <input type="file" id="personalResourceFile" required>
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Upload Resource
+        </button>
+    </form>
+
+    <div id="personalResourceList" class="personal-resource-list">
+        <p class="empty-message">No personal resources uploaded yet.</p>
+    </div>
+
+
+<div id="sharedResourceContent" class="shared-resource-content" hidden>
+    <div class="shared-resource-header">
+        <div>
+            <h2 id="sharedResourceTitle">Course Resources</h2>
+            <p id="sharedResourceDescription">
+                Available learning materials
+            </p>
+        </div>
+
+        <button type="button" id="closeSharedResources">
+            Back to Courses
+        </button>
+    </div>
+
+    <div id="sharedResourceList" class="shared-resource-list">
+        <!-- Selected course materials appear here -->
+    </div>
+</div>
+
+</section>
+
+
+              
+
+    
+
+
+            </main>
+
+        </div>
+
+    </div>
+
+    <script src="js/resources.js" defer></script>
+    <script src="js/theme.js"></script>
+
+</body>
+</html>

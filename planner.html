@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartStudy - Academic management and exam preparation for Computer Science students.">
+    <title>Dashboard | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h2>SmartStudy</h2>
+                <span>CS • 3rd Year</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="courses.html" class="nav-link ">Courses</a>
+                <a href="assignments.html" class="nav-link">Assignments</a>
+                <a href="planner.html" class="nav-link active">Study Planner</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="progress.html" class="nav-link">Progress</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="exams.html" class="nav-link">Exam Preparation</a>
+                <a href="about.html" class="nav-link">About & Guide</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="settings.html" class="nav-link">Settings</a>
+            </div>
+
+        </aside>
+
+
+        <!-- Main application area -->
+        <div class="main-area">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+                <div class="page-heading">
+                 <h1>Study Planner</h1>
+                <p>Organize your study sessions</p>
+              </div>
+
+                <div class="topbar-actions">
+                    <button type="button" class="icon-button" aria-label="Notifications">
+                        Notifications
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="avatar">S</div>
+                        <div class="user-info">
+                            <strong>Student</strong>
+                            <span>CS • 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- Page content -->
+            <main class="main-content">
+
+              
+<section class="welcome-section">
+    <h2>My Study Planner</h2>
+    <p>Plan your study sessions and organize your learning time.</p>
+</section>
+
+<section class="planner-overview">
+    <article class="overview-card">
+        <span>Total Study Sessions</span>
+        <h3 id="totalSessions">0</h3>
+    </article>
+
+    <article class="overview-card">
+        <span>Completed Sessions</span>
+        <h3 id="completedSessions">0</h3>
+    </article>
+
+    <article class="overview-card">
+        <span>Pending Sessions</span>
+        <h3 id="pendingSessions">0</h3>
+    </article>
+</section>
+
+<section class="planner-section">
+    <div class="section-heading">
+        <h2>Add Study Session</h2>
+        <p>Create your personal study schedule.</p>
+    </div>
+
+    <form id="plannerForm" class="planner-form">
+
+        <div class="form-group">
+            <label for="studyTitle">Study activity</label>
+            <input
+                type="text"
+                id="studyTitle"
+                placeholder="e.g. Review Java Chapter 3"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="studyCourse">Course</label>
+            <select id="studyCourse" required>
+                <option value="">Select a course</option>
+                <option value="COSC3023">Operating Systems</option>
+                <option value="COSC3081">Web Programming</option>
+                <option value="COSC3053">Java Programming</option>
+                <option value="COSC3061">Software Engineering</option>
+                <option value="COSC3101">Automata and Complexity Theory</option>
+                <option value="COSC3025">Microprocessor and Assembly Language Programming</option>
+                <option value="IRGI3021">Global Trends</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="studyDate">Study date</label>
+            <input type="date" id="studyDate" required>
+        </div>
+
+        <div class="form-group">
+            <label for="studyTime">Starting time</label>
+            <input type="time" id="studyTime" required>
+        </div>
+
+        <div class="form-group">
+            <label for="studyDuration">Duration (minutes)</label>
+            <input
+                type="number"
+                id="studyDuration"
+                min="15"
+                step="15"
+                value="60"
+                required
+            >
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Add Study Session
+        </button>
+
+    </form>
+</section>
+
+<section class="planner-section">
+    <div class="section-heading">
+        <h2>My Study Sessions</h2>
+        <p>Your personal planned activities.</p>
+    </div>
+
+    <div id="studySessionList" class="study-session-list">
+        <p class="empty-message">No study sessions yet.</p>
+    </div>
+</section>
+
+
+    
+
+
+            </main>
+
+        </div>
+
+    </div>
+
+   <script src="js/planner.js" defer></script>
+   <script src="js/theme.js"></script>
+   <script src="js/sidebar.js"></script>
+
+</body>
+</html>

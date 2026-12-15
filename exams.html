@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartStudy exam preparation for Computer Science students.">
+    <title>Exam Preparation | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/exams.js" defer></script>
+</head>
+
+<body>
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <h2>SmartStudy</h2>
+            <span>CS • 3rd Year</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <a href="courses.html" class="nav-link">Courses</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="planner.html" class="nav-link">Study Planner</a>
+            <a href="calendar.html" class="nav-link">Calendar</a>
+            <a href="progress.html" class="nav-link">Progress</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="exams.html" class="nav-link active">Exam Preparation</a>
+            <a href="about.html" class="nav-link">About & Guide</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html" class="nav-link">Settings</a>
+        </div>
+    </aside>
+
+    <!-- Main application -->
+    <div class="main-area">
+
+        <header class="topbar">
+
+            <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+            <div class="page-heading">
+                <h1>Exam Preparation</h1>
+                <p>Practice questions and test your knowledge.</p>
+            </div>
+
+            <div class="topbar-actions">
+                <div class="user-profile">
+                    <div class="avatar">S</div>
+                    <div class="user-info">
+                        <strong>Student</strong>
+                        <span>CS • 3rd Year</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <!-- Welcome -->
+            <section class="welcome-section">
+                <h2>Exam Preparation</h2>
+                <p>Choose a course and start practicing or take a timed exam.</p>
+            </section>
+
+            <!-- Overview -->
+            <section class="exam-overview">
+                <article class="overview-card">
+                    <span>Available Courses</span>
+                    <h3>7</h3>
+                </article>
+
+                <article class="overview-card">
+                    <span>Practice Mode</span>
+                    <h3>Available</h3>
+                </article>
+
+                <article class="overview-card">
+                    <span>Exam Mode</span>
+                    <h3>Available</h3>
+                </article>
+            </section>
+
+            <!-- Course selection -->
+            <section id="examCourseSection" class="exam-section">
+                <div class="section-heading">
+                    <h2>Choose Your Course</h2>
+                    <p>Select a course to begin your exam preparation.</p>
+                </div>
+
+                <div id="examCourseList" class="exam-course-grid"></div>
+            </section>
+
+            <!-- Previous attempts -->
+            <section id="examHistorySection" class="exam-section">
+                <div class="section-heading">
+                    <h2>My Previous Attempts</h2>
+                    <p>Review your previous practice sessions and exams.</p>
+                </div>
+
+                <div id="examHistoryList" class="exam-history-list">
+                    <p class="empty-message">No previous attempts yet.</p>
+                </div>
+            </section>
+
+            <!-- Mode selection -->
+            <section id="examModeSection" class="exam-section" hidden>
+                <div class="exam-selected-course">
+                    <div>
+                        <h2 id="selectedExamCourse">Course Name</h2>
+                        <p>Choose your preparation mode.</p>
+                    </div>
+
+                    <button type="button" id="backToExamCourses">
+                        Back to Courses
+                    </button>
+                </div>
+
+                <div class="exam-mode-grid">
+                    <button type="button" class="exam-mode-card" id="practiceModeBtn">
+                        <h3>Practice Mode</h3>
+                        <p>Answer questions and receive immediate feedback with explanations.</p>
+                    </button>
+
+                    <button type="button" class="exam-mode-card" id="examModeBtn">
+                        <h3>Exam Mode</h3>
+                        <p>Take a timed examination and review your answers after submission.</p>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Questions -->
+            <section id="questionSection" class="exam-section" hidden>
+
+                <div class="question-header">
+                    <div>
+                        <h2 id="questionModeTitle">Practice Mode</h2>
+                        <p id="questionCourseName">Course Name</p>
+                    </div>
+
+                    <div class="question-header-info">
+                        <span id="questionCounter">Question 1 of 5</span>
+                        <span id="examTimer" hidden>10:00</span>
+                    </div>
+                </div>
+
+                <!-- Question progress -->
+                <div class="question-progress-track">
+                    <div id="questionProgressBar"></div>
+                </div>
+
+                <!-- Question navigation numbers -->
+                <div class="question-navigation-map">
+                    <p>Question navigation</p>
+                    <div id="questionNavigationMap"></div>
+                    <div class="navigation-legend">
+                        <span><i class="legend-current"></i> Current</span>
+                        <span><i class="legend-answered"></i> Answered</span>
+                        <span><i class="legend-unanswered"></i> Unanswered</span>
+                    </div>
+                </div>
+
+                <!-- Question content -->
+                <div class="question-content">
+                    <span class="question-number" id="questionNumber">
+                        QUESTION 1
+                    </span>
+
+                    <h3 id="questionText">Question will appear here.</h3>
+
+                    <div id="answerOptions" class="answer-options"></div>
+
+                    <div id="answerFeedback" class="answer-feedback" hidden>
+                        <h4 id="feedbackTitle"></h4>
+                        <p id="feedbackExplanation"></p>
+                    </div>
+                </div>
+
+                <!-- Question actions -->
+                <div class="question-actions">
+                    <button type="button" id="exitQuestionBtn">
+                        Exit
+                    </button>
+
+                    <div class="question-navigation">
+                        <button type="button" id="previousQuestionBtn">
+                            Previous
+                        </button>
+
+                        <button type="button" id="nextQuestionBtn" class="primary-btn">
+                            Next
+                        </button>
+
+                        <button type="button" id="submitExamBtn" class="primary-btn" hidden>
+                            Submit Exam
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results -->
+            <section id="examResultSection" class="exam-section" hidden>
+                <div class="exam-result-content">
+                    <h2>Assessment Results</h2>
+                    <p id="resultCourseName"></p>
+
+                    <div class="exam-score">
+                        <strong id="finalScore">0%</strong>
+                        <span>Final Score</span>
+                    </div>
+
+                    <div class="exam-result-details">
+                        <p>
+                            Total Questions:
+                            <strong id="resultTotal">0</strong>
+                        </p>
+
+                        <p>
+                            Correct Answers:
+                            <strong id="resultCorrect">0</strong>
+                        </p>
+
+                        <p>
+                            Incorrect Answers:
+                            <strong id="resultIncorrect">0</strong>
+                        </p>
+                    </div>
+
+                    <div class="result-actions">
+                        <button type="button" id="reviewCurrentAttempt" class="secondary-btn">
+                            Review Answers
+                        </button>
+
+                        <button type="button" id="returnToCourses" class="primary-btn">
+                            Return to Courses
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Attempt review -->
+            <section id="examReviewSection" class="exam-section" hidden>
+                <div class="exam-review-header">
+                    <div>
+                        <h2 id="reviewTitle">Attempt Review</h2>
+                        <p id="reviewSubtitle"></p>
+                    </div>
+
+                    <button type="button" id="backFromReview">
+                        Back
+                    </button>
+                </div>
+
+                <div id="examReviewContent" class="exam-review-content"></div>
+            </section>
+
+        </main>
+    </div>
+</div>
+
+<script src="js/theme.js"></script>
+<script src="js/sidebar.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manage your SmartStudy profile and personal preferences.">
+    <title>Settings | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <h2>SmartStudy</h2>
+            <span>CS • 3rd Year</span>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <a href="courses.html" class="nav-link">Courses</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="planner.html" class="nav-link">Study Planner</a>
+            <a href="calendar.html" class="nav-link">Calendar</a>
+            <a href="progress.html" class="nav-link">Progress</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+            <a href="exams.html" class="nav-link">Exam Preparation</a>
+            <a href="about.html" class="nav-link">About & Guide</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="settings.html" class="nav-link active">Settings</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Area -->
+    <div class="main-area">
+
+        <!-- Topbar -->
+        <header class="topbar">
+
+            <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+            <div class="page-heading">
+                <h1>Settings</h1>
+                <p>Manage your account and application preferences</p>
+            </div>
+
+            <div class="topbar-actions">
+                <div class="user-profile">
+                    <div class="avatar">S</div>
+
+                    <div class="user-info">
+                        <strong>Student</strong>
+                        <span>CS • 3rd Year</span>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <section class="welcome-section">
+                <h2>Application Settings</h2>
+                <p>Customize your SmartStudy experience.</p>
+            </section>
+
+
+            <!-- Student Profile -->
+            <section class="settings-section">
+
+                <div class="settings-section-heading">
+                    <div>
+                        <h2>Student Profile</h2>
+                        <p>Manage your personal academic information.</p>
+                    </div>
+                </div>
+
+                <form id="profileForm" class="settings-form">
+
+                    <div class="settings-form-grid">
+
+                        <div class="form-group">
+                            <label for="studentName">Full Name</label>
+                            <input
+                                type="text"
+                                id="studentName"
+                                placeholder="Enter your full name"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentId">Student ID</label>
+                            <input
+                                type="text"
+                                id="studentId"
+                                placeholder="Enter your student ID"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentSection">Section</label>
+                            <input
+                                type="text"
+                                id="studentSection"
+                                placeholder="Enter your section"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="studentDepartment">Department</label>
+                            <input
+                                type="text"
+                                id="studentDepartment"
+                                value="Computer Science"
+                            >
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Save Profile
+                    </button>
+
+                    <p id="profileMessage" class="settings-message" aria-live="polite"></p>
+
+                </form>
+
+            </section>
+
+
+            <!-- Appearance -->
+            <section class="settings-section">
+
+                <div class="settings-section-heading">
+                    <div>
+                        <h2>Appearance</h2>
+                        <p>Choose how SmartStudy looks on your device.</p>
+                    </div>
+                </div>
+
+                <div class="settings-option">
+
+                    <div>
+                        <strong>Dark Mode</strong>
+                        <p>Switch between light and dark appearance.</p>
+                    </div>
+
+                    <label class="settings-switch">
+                        <input type="checkbox" id="darkModeToggle">
+                        <span class="switch-slider"></span>
+                    </label>
+
+                </div>
+
+            </section>
+
+
+            <!-- Data Management -->
+            <section class="settings-section">
+
+                <div class="settings-section-heading">
+                    <div>
+                        <h2>Data Management</h2>
+                        <p>Back up or restore your personal SmartStudy data.</p>
+                    </div>
+                </div>
+
+                <div class="settings-option">
+
+                    <div>
+                        <strong style="font-size: 14px;">Export Personal Data</strong>
+                        <p>Download your personal data as a JSON backup.</p>
+                    </div>
+
+                    <button type="button" id="exportDataBtn" class="secondary-btn">
+                        Export Data
+                    </button>
+
+                </div>
+
+                <div class="settings-option">
+
+                    <div>
+                        <strong style="font-size: 14px;">Import Personal Data</strong>
+                        <p>Restore your data from a previous JSON backup.</p>
+                    </div>
+
+                    <button type="button" id="importDataBtn" class="secondary-btn">
+                        Import Data
+                    </button>
+
+                    <input
+                        type="file"
+                        id="importDataFile"
+                        accept=".json,application/json"
+                        hidden
+                    >
+
+                </div>
+
+                <p id="dataMessage" class="settings-message" aria-live="polite"></p>
+
+            </section>
+
+
+            <!-- Clear Data -->
+            <section class="settings-section danger-section">
+
+                <div class="settings-section-heading">
+                    <div>
+                        <h2>Clear Personal Data</h2>
+                        <p>Remove your locally stored SmartStudy information.</p>
+                    </div>
+                </div>
+
+                <div class="settings-option">
+
+                    <div>
+                        <strong>Delete All Personal Data</strong>
+                        <p>This action cannot be undone. Export a backup first if needed.</p>
+                    </div>
+
+                    <button type="button" id="clearDataBtn" class="danger-btn">
+                        Clear Data
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</div>
+
+<script src="js/settings.js" defer></script>
+<script src="js/theme.js"></script>
+
+</body>
+</html>

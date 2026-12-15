@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SmartStudy - Track your academic progress and exam performance.">
+    <title>Progress | SmartStudy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="brand">
+                <h2>SmartStudy</h2>
+                <span>CS • 3rd Year</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="assignments.html" class="nav-link">Assignments</a>
+                <a href="planner.html" class="nav-link">Study Planner</a>
+                <a href="calendar.html" class="nav-link">Calendar</a>
+                <a href="progress.html" class="nav-link active">Progress</a>
+                <a href="resources.html" class="nav-link">Resources</a>
+                <a href="exams.html" class="nav-link">Exam Preparation</a>
+                <a href="about.html" class="nav-link">About & Guide</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="settings.html" class="nav-link">Settings</a>
+            </div>
+
+        </aside>
+
+        <!-- Main application area -->
+        <div class="main-area">
+
+            <!-- Topbar -->
+            <header class="topbar">
+
+                <button
+    class="menu-toggle"
+    id="menuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="sidebar"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+                <div class="page-heading">
+                    <h1>Progress</h1>
+                    <p>Monitor your academic performance</p>
+                </div>
+
+                <div class="topbar-actions">
+                    <button type="button" class="icon-button" aria-label="Notifications">
+                        Notifications
+                    </button>
+
+                    <div class="user-profile">
+                        <div class="avatar">S</div>
+                        <div class="user-info">
+                            <strong>Student</strong>
+                            <span>CS • 3rd Year</span>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- Page content -->
+            <main class="main-content">
+
+                <section class="welcome-section">
+                    <h2>My Academic Progress</h2>
+                    <p>Monitor your assignments, study activities, and exam performance.</p>
+                </section>
+
+                <!-- General Progress -->
+                <section class="progress-overview">
+
+                    <article class="overview-card">
+                        <span>Total Assignments</span>
+                        <h3 id="progressTotalAssignments">0</h3>
+                    </article>
+
+                    <article class="overview-card">
+                        <span>Completed Assignments</span>
+                        <h3 id="progressCompletedAssignments">0</h3>
+                    </article>
+
+                    <article class="overview-card">
+                        <span>Completed Study Sessions</span>
+                        <h3 id="progressCompletedSessions">0</h3>
+                    </article>
+
+                </section>
+
+                <!-- Assignment Progress -->
+                <section class="progress-section">
+
+                    <div class="section-heading">
+                        <h2>Assignment Completion</h2>
+                        <p>Your overall assignment completion rate.</p>
+                    </div>
+
+                    <div class="progress-bar-container">
+                        <div class="progress-bar">
+                            <div id="assignmentProgressBar" class="progress-fill"></div>
+                        </div>
+
+                        <strong id="assignmentProgressText">0%</strong>
+                    </div>
+
+                </section>
+
+                <!-- Course Study Activity -->
+                <section class="progress-section">
+
+                    <div class="section-heading">
+                        <h2>Course Study Activity</h2>
+                        <p>Completed study sessions for each course.</p>
+                    </div>
+
+                    <div id="courseProgressList" class="course-progress-list">
+                        <p class="empty-message">No study activity available yet.</p>
+                    </div>
+
+                </section>
+
+                <!-- Exam Performance -->
+                <section class="progress-section">
+
+                    <div class="section-heading">
+                        <h2>Exam Performance</h2>
+                        <p>Your results from practice sessions and timed exams.</p>
+                    </div>
+
+                    <div class="progress-overview exam-progress-overview">
+
+                        <article class="overview-card">
+                            <span>Total Attempts</span>
+                            <h3 id="totalExamAttempts">0</h3>
+                        </article>
+
+                        <article class="overview-card">
+                            <span>Average Score</span>
+                            <h3 id="averageExamScore">0%</h3>
+                        </article>
+
+                        <article class="overview-card">
+                            <span>Highest Score</span>
+                            <h3 id="highestExamScore">0%</h3>
+                        </article>
+
+                        <article class="overview-card">
+                            <span>Questions Answered Correctly</span>
+                            <h3 id="totalCorrectAnswers">0</h3>
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- Recent Exam Attempts -->
+                <section class="progress-section">
+
+                    <div class="section-heading">
+                        <h2>Recent Exam Attempts</h2>
+                        <p>Your five most recent completed attempts.</p>
+                    </div>
+
+                    <div id="recentExamAttempts" class="recent-exam-attempts">
+                        <p class="empty-message">No exam attempts available yet.</p>
+                    </div>
+
+                </section>
+
+            </main>
+
+        </div>
+
+    </div>
+  <script src="js/theme.js"></script>
+    <script src="js/progress.js" defer></script>
+    <script src="js/sidebar.js"></script>
+
+</body>
+</html>
