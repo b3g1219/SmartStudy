@@ -424,3 +424,119 @@
         grid-column: auto;
     }
 }
+
+
+
+/* =========================================
+   MOBILE HERO — IMAGE BESIDE TEXT
+========================================= */
+
+@media (max-width: 600px) {
+
+    .landing-hero {
+        position: relative;
+        display: flex;
+        align-items: center;
+        min-height: 560px;
+        padding: 32px 18px;
+        overflow: hidden;
+        border-radius: 16px;
+        background: #F7F9FE;
+    }
+
+    /* Image stays inside the hero on the right */
+    .landing-hero-visual {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        width: 48%;
+        height: 100%;
+        overflow: hidden;
+        z-index: 0;
+    }
+
+    .landing-hero-visual img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    /* Soft blend between text and image */
+    .landing-hero-visual::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+            90deg,
+            #F7F9FE 0%,
+            rgba(247, 249, 254, 0.75) 18%,
+            rgba(160, 160, 160, 0.12) 65%,
+            transparent 100%
+        );
+    }
+
+    /* Text stays above the image */
+    .landing-hero-content {
+        position: relative;
+        z-index: 1;
+        width: 76%;
+        max-width: 290px;
+    }
+
+    .landing-eyebrow {
+        font-size: 12px;
+        line-height: 1.5;
+        letter-spacing: 1.2px;
+    }
+
+    .landing-hero-content h1 {
+        font-size: clamp(32px, 8vw, 40px);
+        line-height: 1.12;
+        margin: 18px 0;
+    }
+
+    .landing-hero-content p {
+        font-size: 14px;
+        line-height: 1.65;
+        margin-bottom: 22px;
+    }
+
+    .landing-hero-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        max-width: 100%;
+        padding: 14px 16px;
+        font-size: 14px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 380px) {
+
+    .landing-hero {
+        min-height: 540px;
+        padding: 26px 16px;
+    }
+
+    .landing-hero-visual {
+        width: 46%;
+    }
+
+    .landing-hero-content {
+        width: 80%;
+    }
+
+    .landing-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .landing-hero-content p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
