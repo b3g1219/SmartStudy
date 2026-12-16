@@ -4,182 +4,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SmartStudy - Academic management and exam preparation for Computer Science students.">
-    <title>Dashboard | SmartStudy</title>
+    <meta name="description" content="SmartStudy - Your Academic Journey, Organized.">
+
+    <title>Welcome | SmartStudy</title>
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/landing.css">
 </head>
 
-<body>
-<div class="app-layout">
+<body class="landing-page">
 
-    <aside class="sidebar" id="sidebar">
-        <div class="brand">
-            <h2>SmartStudy</h2>
-            <span>CS • 3rd Year</span>
-        </div>
+    <main class="landing-container">
 
-        <nav class="sidebar-nav">
-            <a href="index.html" class="nav-link active">Dashboard</a>
-            <a href="courses.html" class="nav-link">Courses</a>
-            <a href="assignments.html" class="nav-link">Assignments</a>
-            <a href="planner.html" class="nav-link">Study Planner</a>
-            <a href="calendar.html" class="nav-link">Calendar</a>
-            <a href="progress.html" class="nav-link">Progress</a>
-            <a href="resources.html" class="nav-link">Resources</a>
-            <a href="exams.html" class="nav-link">Exam Preparation</a>
-            <a href="about.html" class="nav-link">About & Guide</a>
-        </nav>
-
-        <div class="sidebar-bottom">
-            <a href="settings.html" class="nav-link">Settings</a>
-        </div>
-    </aside>
-
-    <div class="main-area">
-
-        <header class="topbar">
-            <button
-    class="menu-toggle"
-    id="menuToggle"
-    type="button"
-    aria-label="Open navigation menu"
-    aria-expanded="false"
-    aria-controls="sidebar"
->
-    <span></span>
-    <span></span>
-    <span></span>
-</button>
-            <div class="page-heading">
-                <h1>Dashboard</h1>
-                <p>Your academic overview</p>
-            </div>
-
-            <div class="topbar-actions">
-                <div class="user-profile">
-                    <div class="avatar" id="dashboardAvatar">S</div>
-                    <div class="user-info">
-                        <strong id="topbarStudentName">Berihu Gebreegzabher</strong>
-                        <span id="topbarStudentDetails">CS • 3rd Year</span>
-                    </div>
-                </div>
-            </div>
+        <!-- BRAND -->
+        <header class="landing-header">
+            <a href="dashboard.html" class="landing-brand">
+                <span class="landing-brand-icon">S</span>
+                <span>SmartStudy</span>
+            </a>
         </header>
 
-        <main class="main-content">
 
-            <section class="welcome-section">
-                <h2 id="welcomeMessage">Welcome back, Berihu Gebreegzabher!</h2>
-                <p class="dashboard-student-details" id="dashboardStudentDetails"></p>
-                <p>Let's make today productive.</p>
-            </section>
+        <!-- HERO -->
+        <section class="landing-hero">
 
-            <section class="stats-grid">
+            <div class="landing-hero-content">
 
-                <article class="stat-card">
-                    <div class="stat-header">
-                        <span class="stat-label">Enrolled Courses</span>
-                        <span class="stat-icon blue">C</span>
-                    </div>
-                    <h3 class="stat-value" id="dashboardTotalCourses">7</h3>
-                    <p class="stat-description">Active courses</p>
-                </article>
+                <span class="landing-eyebrow">
+                    YOUR ACADEMIC COMPANION
+                </span>
 
-                <article class="stat-card">
-                    <div class="stat-header">
-                        <span class="stat-label">Pending Assignments</span>
-                        <span class="stat-icon orange">A</span>
-                    </div>
-                    <h3 class="stat-value" id="dashboardPendingAssignments">0</h3>
-                    <p class="stat-description">Tasks remaining</p>
-                </article>
+                <h1>
+                    Your Academic Journey,
+                    <span>Organized.</span>
+                </h1>
 
-                <article class="stat-card">
-                    <div class="stat-header">
-                        <span class="stat-label">Completed Assignments</span>
-                        <span class="stat-icon green">✓</span>
-                    </div>
-                    <h3 class="stat-value" id="dashboardCompletedAssignments">0</h3>
-                    <p class="stat-description">Successfully completed</p>
-                </article>
+                <p>
+                    SmartStudy helps university students manage their
+                    courses, assignments, study plans, learning resources,
+                    and exam preparation in one place.
+                </p>
 
-                <article class="stat-card">
-                    <div class="stat-header">
-                        <span class="stat-label">Assignment Progress</span>
-                        <span class="stat-icon purple">%</span>
-                    </div>
-                    <h3 class="stat-value" id="dashboardAssignmentProgress">0%</h3>
-                    <p class="stat-description">Assignment completion</p>
-                </article>
+                <a href="dashboard.html" class="landing-hero-button">
+                    Explore SmartStudy
+                    <span>→</span>
+                </a>
 
-            </section>
+            </div>
 
-            <section class="dashboard-grid">
+            <div class="landing-hero-visual">
+                <img
+                    src="images/student-study.jpg"
+                    alt="University student studying with a laptop"
+                >
+            </div>
 
-                <div class="dashboard-panel">
-                    <div class="panel-header">
-                        <div>
-                            <h3>Upcoming Assignments</h3>
-                            <p>Your approaching deadlines</p>
-                        </div>
-                        <a href="assignments.html" class="view-link">View all</a>
-                    </div>
+        </section>
 
-                    <div class="assignment-list" id="dashboardAssignmentList">
-                        <p class="empty-message">Loading assignments...</p>
-                    </div>
+
+        <!-- INTRODUCTION AND FEATURES -->
+        <section class="landing-overview">
+
+            <div class="landing-intro">
+
+                <div class="landing-intro-icon">
+                    <span>📚</span>
                 </div>
 
-                <div class="dashboard-panel">
-                    <div class="panel-header">
-                        <div>
-                            <h3>Today's Study Plan</h3>
-                            <p>Your planned activities</p>
-                        </div>
-                        <a href="planner.html" class="view-link">View planner</a>
-                    </div>
+                <div class="landing-intro-content">
+                    <span class="landing-label">INTRODUCTION</span>
 
-                    <div class="schedule-list" id="dashboardStudyList">
-                        <p class="empty-message">Loading study sessions...</p>
-                    </div>
+                    <h2>What is SmartStudy?</h2>
+
+                    <p>
+                        A simple academic management platform designed
+                        to help students organize their university
+                        activities, stay focused, and monitor their
+                        academic progress.
+                    </p>
                 </div>
 
-                <div class="dashboard-panel">
-                    <div class="panel-header">
-                        <div>
-                            <h3>Upcoming Events</h3>
-                            <p>Your next scheduled activities</p>
-                        </div>
-                        <a href="calendar.html" class="view-link">View calendar</a>
-                    </div>
+            </div>
 
-                    <div class="assignment-list" id="dashboardEventsList">
-                        <p class="empty-message">Loading events...</p>
-                    </div>
+
+            <div class="landing-feature-panel">
+
+                <span class="landing-label">KEY FEATURES</span>
+
+                <div class="landing-feature-list">
+
+                    <span>Course Management</span>
+                    <span>Academic Calendar</span>
+                    <span>Assignment Tracking</span>
+                    <span>Progress Tracking</span>
+                    <span>Study Planner</span>
+                    <span>Exam Preparation</span>
+                    <span>Learning Resources</span>
+
                 </div>
 
-                <div class="dashboard-panel">
-                    <div class="panel-header">
-                        <div>
-                            <h3>Study Overview</h3>
-                            <p>Your study session activity</p>
-                        </div>
-                        <a href="progress.html" class="view-link">View progress</a>
-                    </div>
+            </div>
 
-                    <div class="schedule-list" id="dashboardStudyOverview">
-                        <p class="empty-message">Loading progress...</p>
-                    </div>
-                </div>
+        </section>
 
-            </section>
 
-        </main>
-    </div>
-</div>
+        <!-- FOOTER -->
+        <footer class="landing-footer">
 
-<script src="js/theme.js"></script>
-<script src="js/app.js"></script>
-<script src="js/sidebar.js"></script>
+            <div class="landing-footer-brand">
+                <h2>SmartStudy</h2>
+                <p>Academic Management Platform</p>
+            </div>
+
+            <div class="landing-developer">
+
+                <p>
+                    <strong>Developed by:</strong>
+                    Berihu Gebreegzabher
+                </p>
+
+                <p>
+                    <strong>Department:</strong>
+                    Computer Science
+                </p>
+
+                <p>
+                    <strong>Section:</strong>
+                    02
+                </p>
+
+                <p>
+                    <strong>Student ID:</strong>
+                    UGR/194588/17
+                </p>
+
+            </div>
+
+            <div class="landing-copyright">
+                <p>© 2026 SmartStudy. All rights reserved.</p>
+            </div>
+
+        </footer>
+
+    </main>
+
 </body>
 </html>
